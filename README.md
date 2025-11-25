@@ -54,3 +54,13 @@ El objetivo es crear una aplicación interactiva que permita registrar amigos, e
 ## 🎥 Video de muestra
 
 ![Muestra](Muestra.gif)
+
+---
+
+## 📄 Licencia
+
+El código fuente de este repositorio está licenciado bajo la MIT License.
+Consulta el archivo LICENSE para más detalles.
+
+La documentación y el contenido educativo (incluyendo este README)
+están licenciados bajo Creative Commons CC BY-NC-SA 4.0.
